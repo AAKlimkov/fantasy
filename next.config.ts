@@ -11,13 +11,13 @@ const nextConfig: NextConfig = {
         locale: false
       },
       {
-        source: '/:lang(en|fr|ar)',
+        source: '/:lang(en|fr|ar|ru)',
         destination: '/:lang/dashboards/crm',
         permanent: true,
         locale: false
       },
       {
-        source: '/((?!(?:en|fr|ar|front-pages|favicon.ico)\\b)):path',
+        source: '/((?!(?:en|fr|ar|ru|front-pages|favicon.ico)\\b)):path',
         destination: '/en/:path',
         permanent: true,
         locale: false

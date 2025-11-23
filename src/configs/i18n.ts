@@ -1,10 +1,11 @@
 export const i18n = {
   defaultLocale: 'en',
-  locales: ['en', 'fr', 'ar'],
+  locales: ['en', 'fr', 'ar', 'ru'],
   langDirection: {
     en: 'ltr',
     fr: 'ltr',
-    ar: 'rtl'
+    ar: 'rtl',
+    ru: 'ltl'
   }
 } as const
 

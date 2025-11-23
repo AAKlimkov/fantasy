@@ -47,6 +47,10 @@ const languageData: LanguageDataType[] = [
     langName: 'French'
   },
   {
+    langCode: 'ru',
+    langName: 'Русский'
+  },
+  {
     langCode: 'ar',
     langName: 'Arabic'
   }
